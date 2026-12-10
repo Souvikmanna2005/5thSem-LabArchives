@@ -27,7 +27,7 @@ plt.axis('off')
 #Display brightened image
 plt.subplot(1, 2, 2)
 plt.imshow(output)
-plt.title('Result Image')
+plt.title('Multiplication Image')
 
-plt.tight_layout()
 plt.show()
+plt.tight_layout()

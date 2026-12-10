@@ -4,8 +4,8 @@ import matplotlib.pyplot as plt
 import numpy as np
 
 #Read two grayscale images
-img1=Image.open("tiger1.jpg").convert("L")
-img2=Image.open("tiger2.jpg").convert("L")
+img1=Image.open("add1.jpg").convert("L")
+img2=Image.open("add2.jpg").convert("L")
 
 
 #resize both images to same size
@@ -48,4 +48,6 @@ plt.imshow(result,cmap='gray')
 plt.title('Division Result')
 plt.axis('off')
 
+
 plt.show()
+plt.tight_layout()

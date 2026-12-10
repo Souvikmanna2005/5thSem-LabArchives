@@ -4,7 +4,7 @@ from PIL import Image
 import numpy as np
 import matplotlib.pyplot as plt
 
-img=Image.open('tiger1.jpg')
+img=Image.open('friends.jpg')
 
 #convert image into numpy array
 arr=np.array(img).astype(np.uint16)
@@ -27,7 +27,7 @@ plt.axis('off')
 #Display brightened image
 plt.subplot(1, 2, 2)
 plt.imshow(output)
-plt.title('Result Image')
+plt.title('Addition Image')
 
-plt.tight_layout()
 plt.show()
+plt.tight_layout()

@@ -4,7 +4,7 @@ import numpy as np
 import matplotlib.pyplot as plt
 
 #Read two grayscale images
-img=Image.open("tiger1.jpg").convert("L")
+img=Image.open("sub1.jpg").convert("L")
 
 arr=np.array(img).astype(np.uint16)
 
@@ -27,5 +27,6 @@ plt.imshow(result,cmap='gray')
 plt.title('Result Image')
 plt.axis('off')
 
-plt.tight_layout()
+
 plt.show()
+plt.tight_layout()

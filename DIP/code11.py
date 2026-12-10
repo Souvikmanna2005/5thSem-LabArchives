@@ -4,8 +4,8 @@ from PIL import Image, ImageChops
 import matplotlib.pyplot as plt
 
 #read two grayscale image
-img1=Image.open('tiger1.jpg').convert('L')
-img2=Image.open('tiger2.jpg').convert('L')
+img1=Image.open('add1.jpg').convert('L')
+img2=Image.open('add2.jpg').convert('L')
 
 img2=img2.resize(img1.size)
 
@@ -30,5 +30,5 @@ plt.imshow(result, cmap='gray')
 plt.title('Addition Result')
 plt.axis('off')
 
-plt.tight_layout()
 plt.show()
+plt.tight_layout()
